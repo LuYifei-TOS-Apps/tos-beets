@@ -1,7 +1,7 @@
 {
   "id": "beets",
-  "recipe": "beets-v1",
-  "version": "2.14.1.1",
+  "recipe": "beets-v2",
+  "version": "2.14.1.2",
   "publisher": "Lu Yifei",
   "help": "https://github.com/LuYifei-TOS-Apps/tos-beets#readme",
   "official": "https://beets.io/",
@@ -13,21 +13,21 @@
       "auth": "Beets contributors and LinuxServer.io",
       "descript": "Import, organise and tag a local music collection, and browse it on your NAS.",
       "important": "Use port 19204 for the library browser. Import music with the Beets command in the container console.",
-      "release_note": "Initial TOS package for Beets 2.14.1."
+      "release_note": "Initialize application data without root privileges."
     },
     "zh-cn": {
       "name": "Beets",
       "auth": "Beets 贡献者与 LinuxServer.io",
       "descript": "导入、整理和标记本地音乐，并在 NAS 网页中浏览音乐库。",
       "important": "网页端口为 19204。请在容器控制台执行 Beets 命令导入音乐。",
-      "release_note": "首次发布 Beets 2.14.1 的 TOS 安装包。"
+      "release_note": "以非 root 身份初始化应用数据。"
     },
     "zh-hk": {
       "name": "Beets",
       "auth": "Beets 貢獻者與 LinuxServer.io",
       "descript": "匯入、整理和標記本機音樂，並在 NAS 網頁中瀏覽音樂庫。",
       "important": "網頁連接埠為 19204。請在容器控制台執行 Beets 指令匯入音樂。",
-      "release_note": "首次發佈 Beets 2.14.1 的 TOS 安裝套件。"
+      "release_note": "以非 root 身份初始化應用資料。"
     }
   }
 }
